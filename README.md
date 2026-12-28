@@ -39,12 +39,6 @@ python main.py entrada_1.asm -o saida.txt
 3. Converte registradores para binário e imediatos para complemento de dois.
 4. Junta os campos na ordem definida pelo formato da instrução.
 
-## Limitações
-
-- Os desvios (`beq`, `bne`, `bge`) aceitam só deslocamento numérico, sem rótulos (*labels*).
-- Desvios com deslocamento negativo ainda não são codificados corretamente.
-- Registradores devem ser escritos como `x0` a `x31`.
-
 ## Contexto
 
 Trabalho prático da graduação em Ciência da Computação, UFV - Campus Florestal (2024).
